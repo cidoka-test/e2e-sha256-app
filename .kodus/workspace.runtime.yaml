@@ -1,0 +1,9 @@
+version: 1
+services:
+  compose:
+    files: [.kodus/e2e-compose.yml]
+    public: web
+    health: /health
+    health_timeout: 60
+  expose:
+    - { service: web, port: 3000, kind: http }
