@@ -2,6 +2,6 @@ services:
   web:
     image: node:24-slim
     working_dir: /app
-    volumes: ['..:/app:ro']
+    volumes: ['.:/app:ro']
     command: node src/server.js
     ports: ['3000']
